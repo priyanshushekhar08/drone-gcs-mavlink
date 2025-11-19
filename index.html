@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Drone GCS</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Leaflet CSS -->
+  <link 
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  />
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- LEFT PANEL – TELEMETRY -->
+    <div class="telemetry-box">
+      <h2>📡 Live Telemetry</h2>
+
+      <div class="telemetry-item" id="alt">Altitude: --</div>
+      <div class="telemetry-item" id="spd">Speed: --</div>
+      <div class="telemetry-item" id="bat">Battery: --</div>
+      <div class="telemetry-item" id="lat">Lat: --</div>
+      <div class="telemetry-item" id="lon">Lon: --</div>
+      <div class="telemetry-item" id="time">Time: --</div>
+
+      <img src="images/drone.png" class="drone-img" />
+    </div>
+
+    <!-- RIGHT – MAP -->
+    <div id="map"></div>
+
+  </div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
